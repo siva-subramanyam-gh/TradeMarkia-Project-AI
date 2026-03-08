@@ -1,0 +1,8 @@
+fastapi
+uvicorn
+pydantic
+scikit-learn
+sentence-transformers
+faiss-cpu
+numpy
+joblib
